@@ -1,0 +1,4 @@
+node_modules/
+project 1/*.pdf
+.DS_Store
+Thumbs.db
